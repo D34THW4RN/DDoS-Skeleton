@@ -16,3 +16,6 @@ Modifying IP-related HTTP headers.
 
 # ⚠️Warning
 This should only be used for security testing, white-hat hacking, red-hat hacking, or other authorized activities. Please read the license.
+
+# 💻Usage Command
+python3 DDoS-Skeleton.py or python DDoS-Skeleton.py
