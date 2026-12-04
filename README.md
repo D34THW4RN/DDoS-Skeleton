@@ -1,5 +1,7 @@
 # ☠️DDoS-Skeleton
 DDoS Flood/Attack Tool(This is a DDoS attack tool for security research purposes.)
+<img width="835" height="618" alt="image" src="https://github.com/user-attachments/assets/661e6e3e-a097-423a-aac8-ec8bbe330f38" />
+
 
 # 📊What kind of attack method is it?
 A mix of UDP, TCP, and HTTP sockets is used.
